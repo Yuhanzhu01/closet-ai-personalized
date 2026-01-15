@@ -1,0 +1,8 @@
+
+{
+  "name": "V-Dress: Virtual 3D Wardrobe",
+  "description": "A high-end fashion application featuring 3D body scanning, virtual try-ons with fit heatmaps, and an intelligent outfit builder for a personalized shopping experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
